@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #007bff, #6c63ff);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-container {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 12px;
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+      width: 100%;
+      max-width: 380px;
+      text-align: center;
+    }
+
+    .login-container h2 {
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 18px;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 14px 45px 14px 15px;
+      border: 1px solid #ccc;
+      border-radius: 30px;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s;
+      box-sizing: border-box;
+    }
+
+    .input-group input:focus {
+      border-color: #007bff;
+      box-shadow: 0px 0px 6px rgba(0,123,255,0.3);
+    }
+
+    .input-group i {
+      position: absolute;
+      right: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #666;
+      font-size: 16px;
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 14px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      box-sizing: border-box;
+    }
+
+    .btn-login:hover {
+      background: #0056b3;
+    }
+
+    .error-message {
+      color: red;
+      font-size: 14px;
+      margin-bottom: 10px;
+      display: none;
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <div class="error-message" id="error-msg">Username atau password salah!</div>
+    <form onsubmit="return checkLogin()">
+      <div class="input-group">
+        <input type="text" id="username" placeholder="Username" required>
+        <i class="fa fa-user"></i>
+      </div>
+      <div class="input-group">
+        <input type="password" id="password" placeholder="Password" required>
+        <i class="fa fa-lock"></i>
+      </div>
+      <button type="submit" class="btn-login">Login</button>
+    </form>
+  </div>
+
+  <script>
+    function checkLogin() {
+      let user = document.getElementById("username").value;
+      let pass = document.getElementById("password").value;
+      let errorMsg = document.getElementById("error-msg");
+
+      if (user === "admin" && pass === "12345") {
+        errorMsg.style.display = "none";
+        window.location.href = "profile.html";
+        return false;
+      } else {
+        errorMsg.style.display = "block";
+        return false; 
+      }
+    }
+  </script>
+</body>
+</html>

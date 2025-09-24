@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+      margin-top: 20px;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      flex: 1;
+    }
+
+    .profile-card {
+      max-width: 300px;
+      text-align: center;
+    }
+
+    .profile-card img {
+      width: 120px;
+      border-radius: 50%;
+    }
+
+    .profile-card h3 {
+      margin: 10px 0;
+    }
+
+    .profile-card p {
+      font-size: 14px;
+      color: #777;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 8px 15px;
+      margin: 5px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .btn-follow {
+      background: #007bff;
+      color: white;
+    }
+
+    .btn-message {
+      background: #6c757d;
+      color: white;
+    }
+
+    .social {
+      margin-top: 20px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    .social a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .profile-info table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .profile-info td {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .edit-btn {
+      background: #17a2b8;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      margin-top: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* Riwayat Pendidikan */
+    .education ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .education li {
+      margin-bottom: 10px;
+      padding: 8px;
+      background: #f8f9fa;
+      border-left: 4px solid #007bff;
+      border-radius: 5px;
+    }
+
+    /* Link Tugas */
+    .project-status h4 {
+      margin-bottom: 15px;
+    }
+
+    .task-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .task-list li {
+      margin: 10px 0;
+      padding: 10px;
+      background: #f8f9fa;
+      border-left: 4px solid #007bff;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .task-list li:hover {
+      background: #e9ecef;
+    }
+
+    .task-list a {
+      text-decoration: none;
+      color: #007bff;
+      font-weight: bold;
+    }
+
+    .task-list a:hover {
+      color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="breadcrumb">Home / User / User Profile</div>
+
+    <div class="row">
+      <!-- Left Profile -->
+      <div class="card profile-card">
+        <img src="fotoprofil.jpg" alt="Profile">
+        <h3>BIODATA DIRI</h3>
+        <h4><p>MAHASISWA S1 FISIKA <br>(Elektronika dan instrumentasi)<br>Universitas Hasanuddin</p></h4>
+
+        <!-- Tombol dengan link -->
+        <a href="https://twitter.com/bootdey" target="_blank" class="btn btn-follow">Follow</a>
+        <a href="mailto:fip@jukmuh.al" class="btn btn-message">Message</a>
+
+        <!-- Sosial Media -->
+        <div class="social">
+          <div>💻 Github: <a href="https://github.com/hartonodandi249-glitch/" target="_blank">@hartonodandi249-glitch</a></div>
+          <div>🎵 Tiktok: <a href="https://www.tiktok.com/@dandi.hartono4?_t=ZS-8zzvI7Hwk7z&_r=1" target="_blank">@dandi.hartono4</a></div>
+          <div>📸 Instagram: <a href="https://www.instagram.com/dand.i1010?igsh=dTN1a29weW55amN0" target="_blank">dand.i1010</a></div>
+        </div>
+      </div>
+
+      <!-- Profile Info -->
+      <div class="card profile-info">
+        <table>
+          <tr><td><b>Full Name</b></td><td>DANDI HARTONO</td></tr>
+          <tr><td><b>Email</b></td><td><a href=>hartonodandi58@gmail.com</a></td></tr>
+          <tr><td><b>Phone</b></td><td><a href="tel:2398169029">083137733861</a></td></tr>
+          <tr><td><b>Mobile</b></td><td><a href="tel:3203804539">0895339322464</a></td></tr>
+          <tr><td><b>Address</b></td><td>Perumahan Megah Nusa Madani, Kota Makassar</td></tr>
+        </table>
+        <button class="edit-btn" onclick="alert('Edit profile clicked!')">Edit</button>
+      </div>
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="row" style="margin-top:20px;">
+      <!-- Riwayat Pendidikan -->
+      <div class="card education">
+        <h4>🎓 Riwayat Pendidikan</h4>
+        <ul>
+          <li>MIN 1 BONE (2011 - 2016)</li>
+          <li>MTs Yapis Pat. Bajo (2017 - 2020)</li>
+          <li>SMAN 12 BONE (2021 - 2023)</li>
+          <li>Universitas Hasanuddin - Fisika (2023 - sekarang)</li>
+        </ul>
+      </div>
+
+      <!-- Link Tugas -->
+      <div class="card project-status">
+        <h4>📂 Link Tugas</h4>
+        <ul class="task-list">
+          <li><a href="https://github.com/hartonodandi249-glitch/" target="_blank">membuat akun github</a></li>
+          <li><a href="https://github.com/hartonodandi249-glitch/TugasPPI" target="_blank">Membuat CV berbasis HTML</a></li>
+          <li><a href="" target="_blank">Membuat biodata diri berbasis HTML + css</a></li>
+          <li><a href="mobile-template.html" target="_blank">coming soon</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
